@@ -1,6 +1,6 @@
 {
-  "name": "Open WebUI",
-  "short_name": "WebUI",
+  "name": "ADH AI",
+  "short_name": "ADH-AI",
   "icons": [
     {
       "src": "/static/web-app-manifest-192x192.png",
